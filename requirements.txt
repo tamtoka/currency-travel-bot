@@ -1,0 +1,4 @@
+pyTelegramBotAPI>=4.28,<5
+requests>=2.32,<3
+python-dotenv>=1.1,<2
+Babel>=2.17,<3
